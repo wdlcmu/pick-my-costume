@@ -1231,7 +1231,7 @@ var MAKE_PLANS = {
   "moth-porch-light": {buy: ["Cardboard", "Lampshade (thrifted)", "Tan paint"], time: "40 min", steps: ["Moth: cut big wings from cardboard and paint them dusty tan.", "Strap the wings on with ribbon.", "Porch light: wear yellow and carry the lampshade.", "Moth, orbit the light all night."]},
   "raptor-ranger": {buy: ["Dino hood or hat", "Toy dinosaur", "Rope leash"], time: "25 min + 10 min drying", steps: ["Ranger wears khaki with a hat.", "Partner wears the dino hood.", "Tie the rope to the toy dino.", "Ranger leads, raptor lunges."]},
   "cat-mouse": {buy: ["Cat-ear headband", "Mouse-ear headband"], time: "15 min + 1 hr drying", steps: ["One wears cat ears, the other mouse ears.", "Add whiskers to both.", "Spend the night chasing each other.", "Mouse always escapes at the last second."]},
-  "ketchup-mustard": {buy: ["Red and yellow fabric or felt", "Poster board for caps"], time: "15 min", steps: ["Cut tunic shapes from red and yellow fabric.", "Write the labels in big letters.", "Make matching caps from poster board.", "Stick together like condiments."]},
+  "ketchup-mustard": {buy: ["Red t-shirt and yellow t-shirt", "Red felt or construction paper", "Yellow felt or construction paper", "Safety pins", "Scissors"], time: "15 min", steps: ["Pick who is ketchup and who is mustard first.", "Cut a big blob shape from the red paper and a matching blob from the yellow paper.", "Pin the red blob to the yellow shirt and the yellow blob to the red shirt. Each person wears the other one's color.", "Use 4 safety pins each, pinned from inside the shirt."]},
   "plumber-duo": {buy: ["Red and green caps", "Fake mustaches or eyeliner"], time: "15 min + 10 min drying", steps: ["Wear overalls over red and green shirts.", "Add the matching caps.", "Draw big mustaches.", "Jump on imaginary turtles."]},
   "office-couple": {buy: ["Name tag stickers", "Toy teapot"], time: "10 min", steps: ["Wear white button-downs.", "Write absurd job titles on the name tags.", "One of you carries the teapot everywhere.", "Discuss synergy loudly."]},
   "burger-joint-couple": {buy: ["White apron", "Fake mustache", "Curly red wig", "Costume glasses"], time: "10 min", steps: ["One wears the apron and mustache.", "The other wears the red wig and glasses.", "Take everyone's order.", "Argue about the secret sauce."]},
@@ -13538,8 +13538,8 @@ var ROLE_DIY = {
     "mouse": "Gray felt round ears on a headband, with eyeliner whiskers drawn on."
   },
   "ketchup-mustard": {
-    "ketchup": "Red t-shirt with a big yellow blob pinned to the front, the other condiment color.",
-    "mustard": "Yellow t-shirt with a big red blob pinned to the front, the other condiment color."
+    "ketchup": "Wear a red t-shirt and pin a big yellow blob to the front. Wearing the other condiment's color is the joke.",
+    "mustard": "Wear a yellow t-shirt and pin a big red blob to the front. Wearing the other condiment's color is the joke."
   },
   "office-couple": {
     "the boss": "White button-down shirt tucked in, black pants or skirt, and a name tag with your joke job title.",
